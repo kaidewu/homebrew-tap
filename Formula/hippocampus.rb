@@ -1,19 +1,19 @@
 class Hippocampus < Formula
   desc "Local-first personal memory with semantic recall, an MCP server and a web UI"
   homepage "https://github.com/kaidewu/hippocampus#readme"
-  version "1.2.0"
+  version "1.2.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/kaidewu/hippocampus/releases/download/v1.2.0/hippocampus-aarch64-apple-darwin.tar.xz"
-    sha256 "ea7ce61d40ce0b3df7e9a64839808c2935e3874cf772094be11984a1a38bf19e"
+    url "https://github.com/kaidewu/hippocampus/releases/download/v1.2.1/hippocampus-aarch64-apple-darwin.tar.xz"
+    sha256 "ec3c68a4bb04bb5ffdcf1f1f7b96b8ce4d33d640c172a04eb023362a594a92c2"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kaidewu/hippocampus/releases/download/v1.2.0/hippocampus-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b2555293f6bc215ae782c80eadbf05b2bbd8f4f08e6d78bbaba2cb01c8c9455f"
+      url "https://github.com/kaidewu/hippocampus/releases/download/v1.2.1/hippocampus-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1b9a2ebcb4ce05b498ea9ba7d3a0cad604f49c69ca1c1de4143ea099bf94b18a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kaidewu/hippocampus/releases/download/v1.2.0/hippocampus-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "488337c01cd245f73c2b2770e488a4dc6b1a677899d140a4aa7db71ac97c6f2f"
+      url "https://github.com/kaidewu/hippocampus/releases/download/v1.2.1/hippocampus-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "cdff72f54884b75a1a515bbe3ec9e400a9f3a268bd4e38635e0550122efa7b51"
     end
   end
   license "MIT"
